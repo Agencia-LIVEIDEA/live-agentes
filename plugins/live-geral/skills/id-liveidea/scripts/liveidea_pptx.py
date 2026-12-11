@@ -31,7 +31,7 @@ from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.oxml.ns import qn
 from pptx.util import Emu, Pt
 
-TEMPLATES_FROM = "1.2.0"
+TEMPLATES_FROM = "1.3.0"
 EMU_PER_PX = 6350  # 914400 EMU/in / 144 px/in
 HERE = Path(__file__).resolve().parent
 DARK_BGS = {"grafite", "foto"}
@@ -120,7 +120,8 @@ class Deck:
         raise KeyError(role)
 
     def slide(self, bg="nevoa"):
-        """Página nova. bg: nevoa, cinza, laranja, ambar, grafite ou foto (foto = tema escuro, fundo grafite)."""
+        """Página nova. bg: nevoa, cinza, laranja, ambar, grafite ou foto (foto = tema escuro, fundo grafite).
+        Secundárias (bittersweet, mindaro, periwinkle, blue-crayola) só em página de categoria, uso pontual."""
         s = self.prs.slides.add_slide(self.blank)
         self._bg[s.slide_id] = bg
         fill = s.background.fill
@@ -220,7 +221,8 @@ class Deck:
         """Marcas de borda: esquerda e direita, no meio da altura, a 27 px da borda, 6 pt."""
         bg = self._bg.get(slide.slide_id, "nevoa")
         color = color or {"laranja": "on-laranja", "ambar": "grafite", "grafite": "nevoa",
-                          "foto": "nevoa"}.get(bg, "ink-muted")
+                          "foto": "nevoa", "bittersweet": "grafite", "mindaro": "grafite",
+                          "periwinkle": "grafite", "blue-crayola": "nevoa"}.get(bg, "ink-muted")
         ch = self.o.get("chrome", {})
         inset = self.o["spacing_px"].get("stage-chrome", 27)
         hgt = 12 * 1.4

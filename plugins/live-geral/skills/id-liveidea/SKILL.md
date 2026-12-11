@@ -22,7 +22,7 @@ bash <skill>/scripts/sync_ds.sh
 - `DS_DIR`: a pasta `design-system/` da versão baixada (brand book, tokens, componentes, assets).
 - `DS_KIT`: o kit gerado (`tokens.css`, `fonts.css`, `fonts-inline.css`, `office.json`, logos, ícones, bundle).
 - `DS_VERSION`, `DS_DATE`, `DS_COMMIT`: o que foi aplicado. **Diga ao usuário** no início:
-  "Design system LIVEIDEA v1.2.0 (main @ ce5a99f, 11, novembro, 2026)".
+  "Design system LIVEIDEA v1.3.0 (main @ ce5a99f, 11, dezembro, 2026)".
 
 "Última versão" é a `main`: só entra o que foi mergeado. Branch ou PR aberto não conta. Se a última
 tag `vX.Y.Z` estiver atrás da `main`, vale a `main` (o script avisa).
@@ -92,6 +92,7 @@ esta skill para tudo o que é marca. Para peças de redes e Ghost/lettering em P
 - **Ghost** em caixa-alta, centralizado, inteiro na largura, sangrando só a base. No PowerPoint vai como PNG transparente.
 - **Marcas de borda** (Chrome) em toda página de apresentação, exceto página de peça (KV/mockup em página inteira).
 - **Laranja e âmbar sobre fundo claro** só em 52px de palco (26pt) ou mais. Texto corrido nunca em laranja.
+- **Cores secundárias** (desde a 1.3.0): bittersweet, mindaro, periwinkle e blue-crayola são pontuais, uma por peça, e cada uma é de uma categoria (Cases, Tendências & Mercado, Bastidores, Equipe). Nunca substituem o laranja em capa, abertura ou case. Texto sobre elas em grafite; elas nunca viram texto sobre névoa ou cinza.
 - **Números** sempre em PP Editorial New; **corpo de texto** pelo volume de texto (um por página).
 - **Estimativa** de proposta marcada como estimativa (PÚBLICO ESTIMADO), nunca como entrega.
 - Fotos retas, sem moldura, sem canto arredondado, sem texto sem véu ou degradê.

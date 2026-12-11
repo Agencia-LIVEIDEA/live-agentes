@@ -18,6 +18,8 @@ elemento de marca novo. Se o usuário pedir algo fora disso, faça e registre co
 Mesma relação do palco: 2 px = 1 pt. `body-l` 20 px = 10 pt, `headline-m` 40 px = 20 pt,
 `stat-m` 52 px = 26 pt. Os valores estão em `DS_KIT/office.json`.
 
+**Cores secundárias** (bittersweet, mindaro, periwinkle, blue-crayola): só em detalhe pontual, como tag ou faixa da categoria, com texto grafite por cima; nunca como cor de texto sobre névoa.
+
 **Contraste:** laranja e âmbar sobre névoa só a partir de 26 pt (52 px). Abaixo disso, o destaque em
 serifa e os números vão em grafite. O helper aplica isso sozinho (`ACCENT_MIN_PT`).
 

@@ -24,6 +24,10 @@ um item, vale o README.
 - [ ] Texto corrido sempre `ink`; sobre laranja ou âmbar, grafite.
 - [ ] Logo pela cor do fundo: névoa sobre laranja/grafite/foto; laranja ou grafite sobre névoa/cinza.
 - [ ] Único degradê é o do i (âmbar → laranja).
+- [ ] Secundárias (bittersweet, mindaro, periwinkle, blue-crayola) só em detalhe pontual, uma por peça, nunca no lugar do laranja em capa, abertura ou case.
+- [ ] Cor de categoria certa: Cases = bittersweet, Tendências & Mercado = mindaro, Bastidores = periwinkle, Equipe = blue-crayola.
+- [ ] Texto sobre secundária em grafite (sobre blue-crayola, névoa só a partir de 24 px); secundária nunca como texto, ícone ou fio sobre névoa/cinza.
+- [ ] Bittersweet nunca encostado no laranja sem neutro entre eles.
 
 ## Tipografia
 - [ ] Títulos importantes em duas vozes (reta + itálica humana); uma troca por título.

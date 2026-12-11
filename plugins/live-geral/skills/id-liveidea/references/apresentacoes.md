@@ -32,6 +32,7 @@ deck = Deck(DS_KIT)                       # avisa se a versão for mais nova que
 deck.capa_padrao()                        # sempre a primeira página
 deck.capa_projeto("Nome do projeto", "frase em serifa", ghost="<b>CONCEITO </b><em>EM</em> DUAS")
 s = deck.slide("nevoa")                   # nevoa | cinza | laranja | ambar | grafite | foto
+                                          # secundárias (bittersweet | mindaro | periwinkle | blue-crayola): só página de categoria
 deck.eyebrow(s, 1, "Insight", x=1073, y=223)
 deck.text(s, "Título com <em>destaque</em>", "headline-l", x=1073, y=281, w=749, size=64, weight=700,
           em_color="laranja")

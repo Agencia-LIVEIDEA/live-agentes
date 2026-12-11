@@ -58,7 +58,7 @@ O repositório guarda a cópia em arquivos do design system publicado no claude.
 
 - **Site/landing:** coluna até 640 px no mobile, gutter `space-3`, respiro `space-7`, corpos pela
   tabela mobile do README, barra de progresso âmbar de 3 px no topo, movimento do README com
-  `prefers-reduced-motion`. Texto, links e campos nunca em laranja ou âmbar sobre fundo claro; foco
+  `prefers-reduced-motion`. Texto, links e campos nunca em laranja, âmbar ou cor secundária sobre fundo claro; foco
   visível com `focus`.
 - **Slide em HTML:** palco 1920 × 1080 escalado, Chrome em todas as páginas exceto a de peça.
 - **Peça de rede:** uma ideia por peça, título com a regra da mistura, foto com véu ou degradê quando
